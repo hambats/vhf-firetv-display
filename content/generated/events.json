@@ -2,17 +2,9 @@
   "version": 3,
   "source": "google-calendar-ics",
   "calendarId": "vhf2023calendar@gmail.com",
-  "generatedAt": "2026-12-05T21:01:54.801Z",
+  "generatedAt": "2026-12-08T23:51:05.064Z",
   "note": "Pulled from the public VHF Google Calendar ICS feed (sources/calendar/index.mjs), windowed to the next 120 days. Entries matching content/events-exclude.json (closures, internal volunteer shifts, cancelled/private items) are dropped; everything else is included regardless of whether it has a registration link.",
   "events": [
-    {
-      "id": "hendersonville-women-s-club-meeting-2026-12-08",
-      "title": "Hendersonville Women's Club Meeting",
-      "start": "2026-12-08T15:00:00.000Z",
-      "end": "2026-12-08T17:00:00.000Z",
-      "description": "Empower, Engage, Enrich. A century of empowering women and enriching Henderson County through philanthropic and community service.",
-      "programId": "program-hendersonville-womans-club"
-    },
     {
       "id": "herbal-holiday-gift-making-part-2-with-rebecca-2026-12-09",
       "title": "Herbal Holiday Gift Making Part 2 with Rebecca",
