@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "content/artwork/curated (hand-curated) + content/artwork/drive (Google Drive feed); build-side only",
-  "generatedAt": "2026-12-12T16:04:39.658Z",
+  "generatedAt": "2026-12-12T18:54:29.351Z",
   "sets": {
     "coming-home-artist": [
       {
@@ -582,6 +582,13 @@
       }
     ],
     "program-hot-chocolate": [
+      {
+        "id": "program-hot-chocolate/hot-chocolate-blanket-commons-02.jpg",
+        "src": "content/artwork/curated/program-hot-chocolate/hot-chocolate-blanket-commons-02.jpg",
+        "width": 1920,
+        "height": 1280,
+        "caption": "Photo: Alisa Anton / CC0, via Wikimedia Commons"
+      },
       {
         "id": "program-hot-chocolate/hot-chocolate-bread-commons-01.jpg",
         "src": "content/artwork/curated/program-hot-chocolate/hot-chocolate-bread-commons-01.jpg",
