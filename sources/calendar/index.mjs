@@ -53,7 +53,7 @@ const PROGRAM_KEYWORDS = [
   { programId: "program-pottery", patterns: ["pottery"] },
   { programId: "program-woodworking", patterns: ["woodworking"] },
   { programId: "program-soap-making", patterns: ["soap making", "soap pour"] },
-  { programId: "program-chair-massage", patterns: ["chair massage"] },
+  { programId: "program-chair-massage", patterns: ["massage"] },
   { programId: "program-acupuncture", patterns: ["acupuncture"] },
   // Sourdough sits ahead of kitchen-medicine deliberately: first pattern to
   // hit wins, and a loaf of bread is specific enough to deserve its own
@@ -75,7 +75,8 @@ const PROGRAM_KEYWORDS = [
   { programId: "program-art-therapy", patterns: ["art class", "art workshop", "acrylic pouring", "creative canvas", "botanical sketchbook", "mixed media"] },
   { programId: "program-blacksmithing", patterns: ["blacksmith"] },
   { programId: "program-wreath-making", patterns: ["wreath"] },
-  { programId: "program-friendsgiving", patterns: ["friendsgiving", "thanksgiving"] }
+  { programId: "program-friendsgiving", patterns: ["friendsgiving", "thanksgiving"] },
+  { programId: "program-hot-chocolate", patterns: ["hot chocolate", "hot cocoa"] }
 ];
 
 // A recurring partner-org meeting's calendar description is usually just
