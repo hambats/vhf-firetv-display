@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "Google Drive shared folder (build-side only; see sources/drive)",
-  "generatedAt": "2026-12-11T06:16:57.865Z",
+  "generatedAt": "2026-12-15T10:24:58.970Z",
   "sets": {
     "gen-pop-additions": {
       "section": "farm",
@@ -330,6 +330,10 @@
     }
   },
   "skipped": [
+    {
+      "path": "DJI_0031.MOV",
+      "reason": "loose file at the top level -- put it in Classes, Flyers or Farm Photos"
+    },
     {
       "path": "Flyers/VHF Slide 2.jpg",
       "reason": "flyer expired 2026-11-12"
